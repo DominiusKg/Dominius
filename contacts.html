@@ -1,26 +1,65 @@
-<section class="page" style="background-color:#fbfbfb; color:#c07e7e; padding:40px; font-family:Arial, sans-serif; border-radius:15px; max-width:800px; margin:auto; box-shadow:0 8px 20px rgba(0,0,0,0.2);">
-  <h1 style="color:#000000; text-align:center; margin-bottom:30px; text-shadow: 1px 1px 3px rgba(0,0,0,0.3);">Контакты</h1>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Dominius — Контакты</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-  <p style="text-align:center; font-size:18px; color:#fff; margin-bottom:40px;">г. Бишкек, ул. Амановича, 12</p>
+<header class="header">
+    <div class="container header-flex">
+        <div class="logo">Dominius</div>
 
-  <!-- Вкладки контактов -->
-  <div style="display:flex; justify-content:center; gap:15px; flex-wrap:wrap; margin-bottom:40px;">
-    <a href="tel:+996559559611" style="background:#fff; color:#d4af37; padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:bold; transition:0.3s; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">📞 Телефон</a>
-    <a href="https://wa.me/996559559611" target="_blank" style="background:#25D366; color:#fff; padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:bold; transition:0.3s; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">💬 WhatsApp</a>
-    <a href="https://t.me/@Capitan_Winston" target="_blank" style="background:#0088cc; color:#fff; padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:bold; transition:0.3s; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">✈️ Telegram</a>
-    <a href="https://instagram.com/username" target="_blank" style="background:#E1306C; color:#fff; padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:bold; transition:0.3s; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">📸 Instagram</a>
-  </div>
+        <nav class="nav">
+            <a href="index.html" data-ru="Главная" data-en="Home">Главная</a>
+            <a href="services.html" data-ru="Услуги" data-en="Services">Услуги</a>
+            <a href="about.html" data-ru="О нас" data-en="About">О нас</a>
+        </nav>
 
-  <!-- Карта -->
-  <div style="border:3px solid #fff; border-radius:15px; overflow:hidden; box-shadow:0 8px 20px rgba(0,0,0,0.2);">
-  <iframe
-    src="https://www.google.com/maps?q=RHQ9+G8J,Бишкек&hl=ru&z=17&output=embed"
-    width="100%"
-    height="350"
-    style="border:0;"
-    allowfullscreen=""
-    loading="lazy">
-  </iframe>
-</div>
+        <button id="langBtn" class="lang-btn">EN</button>
+    </div>
+</header>
 
+<section class="contacts-section">
+    <div class="container">
+
+        <h1 class="section-title"
+            data-ru="Контакты"
+            data-en="Contacts">
+            Контакты
+        </h1>
+
+        <p class="contact-address"
+           data-ru="г. Бишкек, ул. Амановича, 12"
+           data-en="Bishkek, Amanovicha str., 12">
+            г. Бишкек, ул. Амановича, 12
+        </p>
+
+        <p class="contact-description"
+           data-ru="Свяжитесь с нами удобным для вас способом. Мы предоставляем профессиональное юридическое сопровождение бизнеса."
+           data-en="Contact us in any convenient way. We provide professional legal support for your business.">
+            Свяжитесь с нами удобным для вас способом. Мы предоставляем профессиональное юридическое сопровождение бизнеса.
+        </p>
+
+        <div class="contact-buttons">
+            <a href="tel:+996559559611" class="contact-btn">📞 Телефон</a>
+            <a href="https://wa.me/996559559611" target="_blank" class="contact-btn">💬 WhatsApp</a>
+            <a href="https://t.me/Capitan_Winston" target="_blank" class="contact-btn">✈ Telegram</a>
+            <a href="https://instagram.com/username" target="_blank" class="contact-btn">📸 Instagram</a>
+        </div>
+
+    </div>
 </section>
+
+<footer class="footer">
+    <div class="container">
+        © 2026 Dominius. All rights reserved.
+    </div>
+</footer>
+
+<script src="lang.js"></script>
+
+</body>
+</html>

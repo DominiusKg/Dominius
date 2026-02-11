@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <title>О компании — Dominius</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="header dark">
-    <div class="container">
-        <a href="index.html" class="logo gold-text">Dominius</a>
+<header class="header">
+    <div class="container header-flex">
+        <a href="index.html" class="logo">Dominius</a>
+        <button id="langBtn" class="lang-btn">EN</button>
     </div>
 </header>
 
@@ -17,33 +19,68 @@
     <div class="container two-columns">
 
         <div>
-            <h1 class="page-title">О компании Dominius</h1>
+            <h1 class="page-title"
+                data-ru="О компании Dominius"
+                data-en="About Dominius">
+                О компании Dominius
+            </h1>
 
-            <p>
+            <p data-ru="Dominius — юридическая компания, созданная для предпринимателей, которые ценят прозрачность, точность и уверенность в будущем."
+               data-en="Dominius is a legal company created for entrepreneurs who value transparency, precision and confidence in the future.">
                 <strong>Dominius</strong> — юридическая компания,
                 созданная для предпринимателей, которые ценят
                 прозрачность, точность и уверенность в будущем.
             </p>
 
-            <p>
+            <p data-ru="Мы помогаем запускать и сопровождать бизнес, обеспечивая полное соответствие законодательству и защищая интересы наших клиентов."
+               data-en="We help launch and support businesses, ensuring full legal compliance and protecting our clients' interests.">
                 Мы помогаем запускать и сопровождать бизнес,
                 обеспечивая полное соответствие законодательству
                 и защищая интересы наших клиентов.
             </p>
 
-            <p>
+            <p data-ru="Наш подход — это не шаблонные решения, а индивидуальная работа с каждым проектом."
+               data-en="Our approach is not template solutions, but individual work with every project.">
                 Наш подход — это не шаблонные решения,
                 а индивидуальная работа с каждым проектом.
             </p>
+
+            <div class="highlight-box">
+                <h3 data-ru="Наш принцип работы"
+                    data-en="Our Working Principle">
+                    Наш принцип работы
+                </h3>
+                <p data-ru="Мы строим долгосрочные отношения с клиентами, предлагая стратегические решения, а не разовые услуги."
+                   data-en="We build long-term relationships with clients by offering strategic solutions, not one-time services.">
+                    Мы строим долгосрочные отношения с клиентами,
+                    предлагая стратегические решения, а не разовые услуги.
+                </p>
+            </div>
+
         </div>
 
         <div class="info-box">
-            <h3>Почему выбирают нас</h3>
+            <h3 data-ru="Почему выбирают нас"
+                data-en="Why Choose Us">
+                Почему выбирают нас
+            </h3>
             <ul>
-                <li>Юридическая точность без компромиссов</li>
-                <li>Конфиденциальность на всех этапах</li>
-                <li>Опыт работы с бизнесом и инвесторами</li>
-                <li>Русский и английский языки</li>
+                <li data-ru="Юридическая точность без компромиссов"
+                    data-en="Legal precision without compromise">
+                    Юридическая точность без компромиссов
+                </li>
+                <li data-ru="Конфиденциальность на всех этапах"
+                    data-en="Confidentiality at every stage">
+                    Конфиденциальность на всех этапах
+                </li>
+                <li data-ru="Опыт работы с бизнесом и инвесторами"
+                    data-en="Experience working with businesses and investors">
+                    Опыт работы с бизнесом и инвесторами
+                </li>
+                <li data-ru="Поддержка на русском и английском"
+                    data-en="Support in Russian and English">
+                    Поддержка на русском и английском
+                </li>
             </ul>
         </div>
 
@@ -54,24 +91,27 @@
     <div class="container values-grid">
 
         <div class="value">
-            <h4>Наша миссия</h4>
-            <p>
+            <h4 data-ru="Наша миссия" data-en="Our Mission">Наша миссия</h4>
+            <p data-ru="Сделать открытие и ведение бизнеса понятным, безопасным и доступным."
+               data-en="To make starting and running a business clear, safe and accessible.">
                 Сделать открытие и ведение бизнеса
                 понятным, безопасным и доступным.
             </p>
         </div>
 
         <div class="value">
-            <h4>Наши ценности</h4>
-            <p>
+            <h4 data-ru="Наши ценности" data-en="Our Values">Наши ценности</h4>
+            <p data-ru="Ответственность, доверие, профессионализм и результат."
+               data-en="Responsibility, trust, professionalism and results.">
                 Ответственность, доверие,
                 профессионализм и результат.
             </p>
         </div>
 
         <div class="value">
-            <h4>Наш подход</h4>
-            <p>
+            <h4 data-ru="Наш подход" data-en="Our Approach">Наш подход</h4>
+            <p data-ru="Мы говорим на языке бизнеса, а не сложных юридических терминов."
+               data-en="We speak the language of business, not complicated legal terminology.">
                 Мы говорим на языке бизнеса,
                 а не сложных юридических терминов.
             </p>
@@ -79,6 +119,8 @@
 
     </div>
 </section>
+
+<script src="lang.js"></script>
 
 </body>
 </html>

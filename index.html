@@ -12,6 +12,20 @@
     <div class="container header-flex">
         <div class="logo">Dominius</div>
 
+        <nav class="nav">
+            <a href="services.html"
+               data-ru="Услуги"
+               data-en="Services">Услуги</a>
+
+            <a href="about.html"
+               data-ru="О нас"
+               data-en="About us">О нас</a>
+
+            <a href="contacts.html"
+               data-ru="Контакты"
+               data-en="Contacts">Контакты</a>
+        </nav>
+
         <button id="langBtn" class="lang-btn">EN</button>
     </div>
 </header>
@@ -20,17 +34,39 @@
     <div class="container hero-grid">
 
         <div class="hero-text">
-            <h1 id="title">Регистрация и создание компаний</h1>
+            <h1>
+                <span class="white"
+                      data-ru="Регистрация и"
+                      data-en="Registration and">
+                      Регистрация и
+                </span><br>
 
-            <p id="desc">
-                Юридическое сопровождение бизнеса: открытие компаний,
-                регистрация юридических лиц и консультации.
+                <span class="gold-text"
+                      data-ru="создание компаний"
+                      data-en="company formation">
+                      создание компаний
+                </span>
+            </h1>
+
+            <p
+               data-ru="Юридическое сопровождение бизнеса: открытие компаний, регистрация юридических лиц и консультации."
+               data-en="Legal support for business: company formation, registration of legal entities and consultations.">
+               Юридическое сопровождение бизнеса: открытие компаний,
+               регистрация юридических лиц и консультации.
             </p>
 
             <div class="buttons">
-                <a href="services.html" class="btn gold" id="btnMore">Подробнее</a>
-                <a href="contacts.html" class="btn outline" id="btnContacts">Контакты</a>
-                <a href="about.html" class="btn outline" id="btnAbout">О нас</a>
+                <a href="contacts.html" class="btn primary"
+                   data-ru="Контакты"
+                   data-en="Contacts">Контакты</a>
+
+                <a href="services.html" class="btn outline"
+                   data-ru="Подробнее"
+                   data-en="Learn more">Подробнее</a>
+
+                <a href="about.html" class="btn outline"
+                   data-ru="О нас"
+                   data-en="About us">О нас</a>
             </div>
         </div>
 
@@ -41,8 +77,54 @@
     </div>
 </section>
 
+<section class="services">
+    <div class="container">
+        <h2
+            data-ru="Наши услуги"
+            data-en="Our Services">
+            Наши услуги
+        </h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3 data-ru="Регистрация ОсОО" data-en="LLC Registration">Регистрация ОсОО</h3>
+                <p data-ru="Полное сопровождение регистрации юридических лиц."
+                   data-en="Full support for legal entity registration.">
+                   Полное сопровождение регистрации юридических лиц.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3 data-ru="Открытие ИП" data-en="Sole Proprietorship Registration">Открытие ИП</h3>
+                <p data-ru="Быстрое оформление и консультации по налогам."
+                   data-en="Fast registration and tax консультации.">
+                   Быстрое оформление и консультации по налогам.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3 data-ru="Юридическое сопровождение" data-en="Legal Support">Юридическое сопровождение</h3>
+                <p data-ru="Договоры, изменения, защита интересов бизнеса."
+                   data-en="Contracts, amendments and business protection.">
+                   Договоры, изменения, защита интересов бизнеса.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3 data-ru="Бизнес-консалтинг" data-en="Business Consulting">Бизнес-консалтинг</h3>
+                <p data-ru="Помощь в выборе структуры и налоговом планировании."
+                   data-en="Help with business structure and tax planning.">
+                   Помощь в выборе структуры и налоговом планировании.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
 <footer class="footer">
-    <div class="container" id="footerText">
+    <div class="container"
+         data-ru="© 2026 Dominius. Все права защищены."
+         data-en="© 2026 Dominius. All rights reserved.">
         © 2026 Dominius. Все права защищены.
     </div>
 </footer>

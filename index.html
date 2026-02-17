@@ -2,133 +2,167 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Dominius — Company Registration</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dominius — Регистрация и создание компаний</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* ================= HERO ================= */
+        .hero {
+            position: relative;
+            min-height: 100vh; /* теперь занимает весь экран и больше */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(rgba(4,15,35,0.85), rgba(4,15,35,0.85)),
+                        url("images/office2.jpg.png") center 30%/cover no-repeat;
+            padding: 100px 20px; /* добавим пространство снизу, чтобы скролл был */
+        }
+
+        .hero-content {
+            max-width: 700px;
+            text-align: center;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            line-height: 1.1;
+            color: #D4AF37;
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #ccc;
+            margin-bottom: 40px;
+        }
+
+        /* ================= BUTTONS ================= */
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .btn.secondary {
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+        }
+
+        .btn.secondary:hover {
+            background: #D4AF37;
+            color: #050f28;
+            transform: translateY(-3px);
+        }
+
+        .btn.primary {
+            /* теперь делаем как остальные */
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            background: transparent;
+        }
+
+        .btn.primary:hover {
+            background: #D4AF37;
+            color: #050f28;
+            transform: translateY(-3px);
+        }
+
+        /* ================= HEADER ================= */
+        .header {
+            background: #0F172A;
+            padding: 20px 0;
+            position: relative;
+            z-index: 10;
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #D4AF37;
+        }
+
+        .logo:hover {
+            opacity: 0.8;
+            transition: 0.3s;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .lang-btn:hover {
+            background: #D4AF37;
+            color: #0F172A;
+        }
+    </style>
 </head>
 <body>
 
 <header class="header">
     <div class="container header-flex">
-        <div class="logo">Dominius</div>
-
-        <nav class="nav">
-            <a href="services.html"
-               data-ru="Услуги"
-               data-en="Services">Услуги</a>
-
-            <a href="about.html"
-               data-ru="О нас"
-               data-en="About us">О нас</a>
-
-            <a href="contacts.html"
-               data-ru="Контакты"
-               data-en="Contacts">Контакты</a>
-        </nav>
+        <!-- Логотип кликабельный -->
+        <a href="index.html" class="logo gold-text">Dominius</a>
 
         <button id="langBtn" class="lang-btn">EN</button>
     </div>
 </header>
 
 <section class="hero">
-    <div class="container hero-grid">
+    <div class="container hero-content">
 
-        <div class="hero-text">
-            <h1>
-                <span class="white"
-                      data-ru="Регистрация и"
-                      data-en="Registration and">
-                      Регистрация и
-                </span><br>
+        <h1>
+            <span class="white" data-ru="Регистрация и" data-en="Registration and">Регистрация и</span><br>
+            <span class="gold-text" data-ru="создание компаний" data-en="company formation">создание компаний</span>
+        </h1>
 
-                <span class="gold-text"
-                      data-ru="создание компаний"
-                      data-en="company formation">
-                      создание компаний
-                </span>
-            </h1>
+        <p data-ru="Юридическое сопровождение бизнеса: открытие компаний, регистрация юридических лиц и консультации."
+           data-en="Legal support for business: company formation, registration of legal entities and consultations.">
+           Юридическое сопровождение бизнеса: открытие компаний, регистрация юридических лиц и консультации.
+        </p>
 
-            <p
-               data-ru="Юридическое сопровождение бизнеса: открытие компаний, регистрация юридических лиц и консультации."
-               data-en="Legal support for business: company formation, registration of legal entities and consultations.">
-               Юридическое сопровождение бизнеса: открытие компаний,
-               регистрация юридических лиц и консультации.
-            </p>
-
-            <div class="buttons">
-                <a href="contacts.html" class="btn primary"
-                   data-ru="Контакты"
-                   data-en="Contacts">Контакты</a>
-
-                <a href="services.html" class="btn outline"
-                   data-ru="Подробнее"
-                   data-en="Learn more">Подробнее</a>
-
-                <a href="about.html" class="btn outline"
-                   data-ru="О нас"
-                   data-en="About us">О нас</a>
-            </div>
-        </div>
-
-        <div class="hero-image">
-            <img src="images/office.jpg.jfif" alt="Dominius office">
+        <div class="buttons">
+            <a href="services.html" class="btn secondary" data-ru="Подробнее" data-en="More details">Подробнее</a>
+            <a href="about.html" class="btn secondary" data-ru="О нас" data-en="About us">О нас</a>
+            <a href="contacts.html" class="btn secondary" data-ru="Контакты" data-en="Contacts">Контакты</a>
         </div>
 
     </div>
 </section>
 
-<section class="services">
+<footer class="footer-contacts">
     <div class="container">
-        <h2
-            data-ru="Наши услуги"
-            data-en="Our Services">
-            Наши услуги
-        </h2>
-
-        <div class="cards">
-            <div class="card">
-                <h3 data-ru="Регистрация ОсОО" data-en="LLC Registration">Регистрация ОсОО</h3>
-                <p data-ru="Полное сопровождение регистрации юридических лиц."
-                   data-en="Full support for legal entity registration.">
-                   Полное сопровождение регистрации юридических лиц.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3 data-ru="Открытие ИП" data-en="Sole Proprietorship Registration">Открытие ИП</h3>
-                <p data-ru="Быстрое оформление и консультации по налогам."
-                   data-en="Fast registration and tax консультации.">
-                   Быстрое оформление и консультации по налогам.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3 data-ru="Юридическое сопровождение" data-en="Legal Support">Юридическое сопровождение</h3>
-                <p data-ru="Договоры, изменения, защита интересов бизнеса."
-                   data-en="Contracts, amendments and business protection.">
-                   Договоры, изменения, защита интересов бизнеса.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3 data-ru="Бизнес-консалтинг" data-en="Business Consulting">Бизнес-консалтинг</h3>
-                <p data-ru="Помощь в выборе структуры и налоговом планировании."
-                   data-en="Help with business structure and tax planning.">
-                   Помощь в выборе структуры и налоговом планировании.
-                </p>
-            </div>
+        <div class="contacts-bottom">
+            📞 +996559559611  
+            &nbsp;&nbsp; | &nbsp;&nbsp;
+            
         </div>
-    </div>
-</section>
-
-<footer class="footer">
-    <div class="container"
-         data-ru="© 2026 Dominius. Все права защищены."
-         data-en="© 2026 Dominius. All rights reserved.">
-        © 2026 Dominius. Все права защищены.
     </div>
 </footer>
 
 <script src="lang.js"></script>
+
 </body>
 </html>

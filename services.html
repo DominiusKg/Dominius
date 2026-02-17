@@ -3,13 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <title>Услуги — Dominius</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="header dark">
-    <div class="container">
+    <div class="container header-flex">
         <a href="index.html" class="logo gold-text">Dominius</a>
+
+        <nav class="nav">
+            <a href="index.html" data-ru="Главная" data-en="Home">Главная</a>
+            <a href="services.html" data-ru="Услуги" data-en="Services">Услуги</a>
+            <a href="about.html" data-ru="О нас" data-en="About">О нас</a>
+            <a href="contacts.html" data-ru="Контакты" data-en="Contacts">Контакты</a>
+        </nav>
+
         <button id="langBtn" class="lang-btn">EN</button>
     </div>
 </header>
@@ -17,9 +26,7 @@
 <section class="section">
     <div class="container">
 
-        <h1 class="page-title"
-            data-ru="Юридические услуги"
-            data-en="Legal Services">
+        <h1 class="page-title" data-ru="Юридические услуги" data-en="Legal Services">
             Юридические услуги
         </h1>
 
@@ -99,6 +106,12 @@
 
     </div>
 </section>
+
+<footer class="footer">
+    <div class="container">
+        © 2026 Dominius. All rights reserved.
+    </div>
+</footer>
 
 <script src="lang.js"></script>
 

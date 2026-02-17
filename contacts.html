@@ -5,12 +5,99 @@
     <title>Dominius — Контакты</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* ================= Контакты — локальные улучшения ================= */
+        .contacts-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #0F172A, #111827);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 48px;
+            color: #D4AF37;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        .contact-address {
+            text-align: center;
+            font-size: 22px;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .contact-description {
+            text-align: center;
+            font-size: 18px;
+            color: #ccc;
+            max-width: 700px;
+            margin: 0 auto 50px;
+            line-height: 1.6;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-bottom: 70px;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            padding: 16px 28px;
+            font-size: 16px;
+            border-radius: 12px;
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            background: rgba(212, 175, 55, 0.05);
+            backdrop-filter: blur(5px);
+        }
+
+        .contact-btn:hover {
+            background: #D4AF37;
+            color: #0F172A;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(212,175,55,0.4);
+        }
+
+        .map-wrapper {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto 50px;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(212,175,55,0.3);
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+            filter: grayscale(100%) brightness(0.85);
+        }
+
+        /* ================= FOOTER ================= */
+        .footer {
+            padding: 40px 0;
+            text-align: center;
+            background: #0F172A;
+            border-top: 1px solid rgba(212,175,55,0.2);
+            color: #9CA3AF;
+            font-size: 16px;
+        }
+    </style>
 </head>
 <body>
 
 <header class="header">
     <div class="container header-flex">
-        <div class="logo">Dominius</div>
+        <!-- Логотип кликабельный -->
+        <a href="index.html" class="logo gold-text">Dominius</a>
 
         <nav class="nav">
             <a href="index.html" data-ru="Главная" data-en="Home">Главная</a>
@@ -25,20 +112,14 @@
 <section class="contacts-section">
     <div class="container">
 
-        <h1 class="section-title"
-            data-ru="Контакты"
-            data-en="Contacts">
+        <h1 class="section-title" data-ru="Контакты" data-en="Contacts">
             Контакты
         </h1>
 
-        <p class="contact-address"
-           data-ru="г. Бишкек, ул. Амановича, 12"
-           data-en="Bishkek, Amanovicha str., 12">
-            г. Бишкек, ул. Амановича, 12
-        </p>
+        
 
-        <p class="contact-description"
-           data-ru="Свяжитесь с нами удобным для вас способом. Мы предоставляем профессиональное юридическое сопровождение бизнеса."
+        <p class="contact-description" 
+           data-ru="Свяжитесь с нами удобным для вас способом. Мы предоставляем профессиональное юридическое сопровождение бизнеса." 
            data-en="Contact us in any convenient way. We provide professional legal support for your business.">
             Свяжитесь с нами удобным для вас способом. Мы предоставляем профессиональное юридическое сопровождение бизнеса.
         </p>
@@ -47,7 +128,13 @@
             <a href="tel:+996559559611" class="contact-btn">📞 Телефон</a>
             <a href="https://wa.me/996559559611" target="_blank" class="contact-btn">💬 WhatsApp</a>
             <a href="https://t.me/Capitan_Winston" target="_blank" class="contact-btn">✈ Telegram</a>
-            <a href="https://instagram.com/username" target="_blank" class="contact-btn">📸 Instagram</a>
+            <a href="https://www.instagram.com/dominiuskg/" target="_blank" class="contact-btn">📸 Instagram</a>
+        </div>
+
+        <!-- Карта -->
+        <div class="map-wrapper">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2924.123456789!2d74.123456!3d42.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x389eb123456789ab%3A0xabcdef1234567890!2z0JrQsNC70LDRgtC40YbRjNC60L7QstGB0YLQsNC90LjQuSDQv9C-0LvQuNC5!5e0!3m2!1sru!2skg!4v1678901234567!5m2!1sru!2skg" 
+                    allowfullscreen="" loading="lazy"></iframe>
         </div>
 
     </div>
